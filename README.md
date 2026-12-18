@@ -73,76 +73,50 @@ me = {
 
 ## 💼 experience
 
+### 📊 Strategy & Consulting Analyst
+**IITK Consulting Group (ICG)** · <sub>2026</sub>
 
-<table>
+- Researched market trends and built strategy frameworks, decks and client pitch materials.
+- Studied the semiconductor ecosystem and the India Semiconductor Mission (ISM) to identify strategies for India's growth in the sector.
 
-  <tr>
+### 🎪 Festival Volunteer
+**Antaragni, IIT Kanpur** · <sub>Aug 2025 – Oct 2025</sub>
 
-    <td width="36%" valign="top"><b>Strategy & Consulting Analyst</b><br /><sub>IITK Consulting Group (ICG) · 2026</sub></td>
-
-    <td valign="top">Researched market trends and built strategy frameworks, decks and pitch materials. Studied the semiconductor ecosystem and the India Semiconductor Mission (ISM).</td>
-
-  </tr>
-
-  <tr>
-
-    <td width="36%" valign="top"><b>Festival Volunteer</b><br /><sub>Antaragni, IIT Kanpur · Aug 2025 to Oct 2025</sub></td>
-
-    <td valign="top">Helped with logistics, crowd management and on-ground operations for one of Asia's largest college cultural festivals.</td>
-
-  </tr>
-
-</table>
+- Handled logistics, crowd management and on-ground operations for one of Asia's largest college cultural festivals.
 
 
 ## 🚀 projects
 
-
 <table>
-
   <tr>
-
     <td width="50%" valign="top">
-
       <h3>🌱 Seed-Spraying Wheel Mechanism</h3>
-
-      <sub><b>hardware · Nov 2026</b></sub>
-
-      <p>Automated seed-spraying prototype for precision agriculture, with custom 3D-printed parts and CAD models.</p>
-
-      <p><code>Arduino Uno</code> <code>L298</code> <code>SG90 Servo</code> <code>Fusion 360</code> <code>Inventor</code> <code>AutoCAD</code></p>
-
+      <sub><b>Hardware · Nov 2026</b></sub>
+      <p>Automated seed-spraying prototype for precision agriculture. Built with an Arduino Uno, L298 motor driver and SG90 servo, plus custom 3D-printed parts designed in CAD.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+        <img src="https://img.shields.io/badge/Fusion_360-F7931E?style=flat-square" alt="Fusion 360" />
+        <img src="https://img.shields.io/badge/Inventor-0696D7?style=flat-square" alt="Inventor" />
+        <img src="https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white" alt="AutoCAD" />
+        <img src="https://img.shields.io/badge/3D_Printing-444444?style=flat-square" alt="3D Printing" />
+      </p>
     </td>
-
     <td width="50%" valign="top">
-
-      <h3>🧲 Ferromagnetism & Curie Temperature</h3>
-
-      <sub><b>educational media · Oct 2026</b></sub>
-
-      <p>Scripted, produced and co-developed a project explaining the thermodynamics and quantum mechanics of losing and regaining ferromagnetism at the Curie temperature.</p>
-
-      <p><code>Scripting</code> <code>Production</code> <code>Teamwork</code></p>
-
+      <h3>🧲 Ferromagnetism &amp; Curie Temperature</h3>
+      <sub><b>Educational media · Oct 2026</b></sub>
+      <p>Scripted, produced and co-developed a video-style project explaining the thermodynamics and quantum mechanics behind losing and regaining ferromagnetism at the Curie temperature.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Scripting-A21517?style=flat-square" alt="Scripting" />
+        <img src="https://img.shields.io/badge/Production-A21517?style=flat-square" alt="Production" />
+        <img src="https://img.shields.io/badge/Physics-444444?style=flat-square" alt="Physics" />
+      </p>
     </td>
-
   </tr>
-
-  <tr>
-
-    <td width="100%" colspan="2" valign="top">
-
-      <h3>📂 <a href="https://github.com/YOUR_USERNAME">More Work</a></h3>
-
-      <sub><b>everything else</b></sub>
-
-      <p>More projects live here.</p>
-
-    </td>
-
-  </tr>
-
 </table>
+
+<p align="center">
+  <a href="https://github.com/ryanwrk078?tab=repositories"><img src="https://img.shields.io/badge/more_work_on_github-A21517?style=for-the-badge&logo=github&logoColor=white" alt="More work on GitHub" /></a>
+</p>
 
 
 ## 🧰 stack
