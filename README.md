@@ -74,7 +74,7 @@ me = {
 ## 💼 experience
 
 ### 📊 Strategy & Consulting Analyst
-**IITK Consulting Group (ICG)** · <sub>2026</sub>
+**IITK Consulting Group (ICG)** · <sub>Aug 2026</sub>
 
 - Researched market trends and built strategy frameworks, decks and client pitch materials.
 - Studied the semiconductor ecosystem and the India Semiconductor Mission (ISM) to identify strategies for India's growth in the sector.
@@ -103,7 +103,7 @@ me = {
     </td>
     <td width="50%" valign="top">
       <h3>🧲 Ferromagnetism &amp; Curie Temperature</h3>
-      <sub><b>Educational media · Oct 2026</b></sub>
+      <sub><b>Educational Video · Oct 2026</b></sub>
       <p>Scripted, produced and co-developed a video-style project explaining the thermodynamics and quantum mechanics behind losing and regaining ferromagnetism at the Curie temperature.</p>
       <p>
         <img src="https://img.shields.io/badge/Scripting-A21517?style=flat-square" alt="Scripting" />
